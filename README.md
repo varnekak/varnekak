@@ -1,5 +1,5 @@
 ## Hi, I'm Varneka K👋
-🔭 I am a second year AIML student<br><br>🌱 I m currently trying to expand my knowledge on ML
+🔭 I am an AIML student<br><br>🌱 I m currently trying to expand my knowledge on ML
 
 
 # 💻 Tech Stack:
