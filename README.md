@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="./banner.png"
+    src="./varnekabannero.png"
     width="100%"
     alt="Varneka - Veni Vidi Vici"
   />
