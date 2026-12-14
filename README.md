@@ -1,6 +1,7 @@
+
 <!-- ========================================================= -->
 <!--              VARNEKA K | GITHUB PROFILE                   -->
-<!--       MIDNIGHT PURPLE • VINTAGE • INDIE AESTHETIC          -->
+<!--       ATHENA • DARK ACADEMIA • ANTIQUE GOLD                -->
 <!-- ========================================================= -->
 
 <!-- HEADER BANNER -->
@@ -18,20 +19,20 @@
 <h1 align="center">Hey there, I'm VARNEKA K ✦</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3000&pause=1000&color=A78BBA&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Exploring+the+World+of+Neural+Networks;Building+Ideas+Into+Intelligent+Systems;Learning%2C+Experimenting+%26+Creating" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=20&duration=3000&pause=1000&color=C6A66B&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Exploring+the+World+of+Neural+Networks;Building+Ideas+Into+Intelligent+Systems;Learning%2C+Experimenting+%26+Creating" alt="Typing animation"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/varnekak?style=for-the-badge&color=49345F&labelColor=21152F&logo=github&label=Followers" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/varnekak/varnekak?style=for-the-badge&color=765C85&labelColor=21152F&logo=github&label=Stars" alt="Stars"/>
-  <img src="https://komarev.com/ghpvc/?username=varnekak&style=for-the-badge&color=A78BBA&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/varnekak?style=for-the-badge&color=C6A66B&labelColor=0B0B0F&logo=github&logoColor=C6A66B&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/varnekak/varnekak?style=for-the-badge&color=812D3B&labelColor=0B0B0F&logo=github&logoColor=C6A66B&label=Stars" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=varnekak&style=for-the-badge&color=C6A66B&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 <br>
 
 <!-- ABOUT ME -->
 
-<h2 align="center">✧ About Me ✧</h2>
+<h2 align="center">✦ About Me ✦</h2>
 
 <table align="center" border="0">
 <tr>
@@ -53,7 +54,7 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 </td>
 
 <td width="35%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api?username=varnekak&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BBA&icon_color=D8A7B1&text_color=E4D5ED" width="100%" alt="GitHub profile overview"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=varnekak&show_icons=true&hide_border=true&bg_color=0B0B0F&title_color=C6A66B&icon_color=812D3B&text_color=E8DFD0" width="100%" alt="GitHub profile overview"/>
 </td>
 </tr>
 </table>
@@ -62,7 +63,7 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 
 <!-- TECH STACK -->
 
-<h2 align="center">✧ Tech Stack & Tools ✧</h2>
+<h2 align="center">✦ Tech Stack & Tools ✦</h2>
 
 <p align="center">
   <i>Things I use, build with and continue to explore.</i>
@@ -93,18 +94,18 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-49345F?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-765C85?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Plotly-49345F?style=flat-square&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-765C85?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-49345F?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-C6A66B?style=flat-square&logo=pandas&logoColor=0B0B0F"/>
+  <img src="https://img.shields.io/badge/Matplotlib-812D3B?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Plotly-C6A66B?style=flat-square&logo=plotly&logoColor=0B0B0F"/>
+  <img src="https://img.shields.io/badge/XGBoost-812D3B?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-527B7B?style=flat-square&logo=google&logoColor=white"/>
 </p>
 
 <br>
 
 <!-- FEATURED PROJECTS -->
 
-<h2 align="center">✧ Featured Projects ✧</h2>
+<h2 align="center">✦ Featured Projects ✦</h2>
 
 <p align="center">
   <i>A collection of things I've built, experimented with and learned from.</i>
@@ -191,10 +192,10 @@ Hands-on machine learning and data analysis experiments using Python libraries.
 
 <!-- RESEARCH AND LEADERSHIP -->
 
-<h2 align="center">✧ Research & Leadership ✧</h2>
+<h2 align="center">✦ Research & Leadership ✦</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IEEE-Computational%20Intelligence%20Society-49345F?style=for-the-badge&logo=ieee&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IEEE-Computational%20Intelligence%20Society-C6A66B?style=for-the-badge&logo=ieee&logoColor=0B0B0F"/>
 </p>
 
 <p align="center">
@@ -211,38 +212,38 @@ Hands-on machine learning and data analysis experiments using Python libraries.
 
 <!-- GITHUB STATISTICS -->
 
-<h2 align="center">✧ GitHub Analytics ✧</h2>
+<h2 align="center">✦ GitHub Analytics ✦</h2>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=varnekak&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BBA&icon_color=D8A7B1&text_color=E4D5ED&rank_icon=github" alt="GitHub statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varnekak&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BBA&text_color=E4D5ED" alt="Top languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=varnekak&show_icons=true&hide_border=true&bg_color=0B0B0F&title_color=C6A66B&icon_color=812D3B&text_color=E8DFD0&rank_icon=github" alt="GitHub statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varnekak&layout=compact&hide_border=true&bg_color=0B0B0F&title_color=C6A66B&text_color=E8DFD0" alt="Top languages"/>
 </p>
 
 <br>
 
 <!-- STREAK -->
 
-<h2 align="center">✧ Contribution Streak ✧</h2>
+<h2 align="center">✦ Contribution Streak ✦</h2>
 
 <p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=varnekak&theme=transparent&hide_border=true&background=0D1117&ring=A78BBA&fire=D8A7B1&currStreakLabel=A78BBA&sideLabels=A78BBA&dates=E4D5ED&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+  <img width="65%" src="https://streak-stats.demolab.com?user=varnekak&theme=transparent&hide_border=true&background=0B0B0F&ring=C6A66B&fire=812D3B&currStreakLabel=C6A66B&sideLabels=C6A66B&dates=E8DFD0&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
 </p>
 
 <br>
 
 <!-- ACTIVITY GRAPH -->
 
-<h2 align="center">✧ Contribution Activity ✧</h2>
+<h2 align="center">✦ Contribution Activity ✦</h2>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=varnekak&bg_color=0D1117&color=E4D5ED&line=A78BBA&point=D8A7B1&area=true&hide_border=true&custom_title=My%20Coding%20Journey" alt="Contribution graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=varnekak&bg_color=0B0B0F&color=E8DFD0&line=C6A66B&point=812D3B&area=true&hide_border=true&custom_title=My%20Coding%20Journey" alt="Contribution graph"/>
 </p>
 
 <br>
 
 <!-- CONTRIBUTION SNAKE -->
 
-<h2 align="center">✧ My Contribution Garden ✧</h2>
+<h2 align="center">✦ My Contribution Garden ✦</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/varnekak/varnekak/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
@@ -273,7 +274,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=A78BBA&color_dots=21152F,49345F,765C85,A78BBA,D8A7B1
+            dist/github-contribution-grid-snake.svg?color_snake=C6A66B&color_dots=29272A,812D3B,527B7B,C6A66B,E8DFD0
 
       - name: Deploy Snake
         uses: peaceiris/actions-gh-pages@v4
@@ -287,7 +288,7 @@ jobs:
 
 <!-- CONNECT -->
 
-<h2 align="center">✧ Let's Connect ✧</h2>
+<h2 align="center">✦ Let's Connect ✦</h2>
 
 <p align="center">
   <i>Always open to interesting conversations, collaborations and new ideas.</i>
@@ -295,10 +296,10 @@ jobs:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/varneka-kirubanandhan-603179332/">
-    <img src="https://img.shields.io/badge/LinkedIn-49345F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-C6A66B?style=for-the-badge&logo=linkedin&logoColor=0B0B0F" alt="LinkedIn"/>
   </a>
   <a href="mailto:varnekak2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-765C85?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-812D3B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -319,7 +320,7 @@ jobs:
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21152F,40:49345F,75:765C85,100:A78BBA&height=140&section=footer&text=Stay%20Curious%20%7C%20Keep%20Creating&fontSize=20&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Purple footer banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0F,45:29272A,75:812D3B,100:C6A66B&height=140&section=footer&text=Veni%20Vidi%20Vici&fontSize=25&fontColor=E8DFD0&fontAlignY=65" width="100%" alt="Athena themed footer"/>
 </p>
 
 <!-- END OF README -->
