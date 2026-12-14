@@ -53,9 +53,15 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 
 </td>
 
+
 <td width="35%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api?username=varnekak&show_icons=true&hide_border=true&bg_color=0B0B0F&title_color=C6A66B&icon_color=812D3B&text_color=E8DFD0" width="100%" alt="GitHub profile overview"/>
+  <img
+    src="./download (5).jpg"
+    width="100%"
+    alt="Athena - Goddess of Wisdom and Strategy"
+  />
 </td>
+
 </tr>
 </table>
 
