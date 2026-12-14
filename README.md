@@ -66,7 +66,6 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 </table>
 
 <br>
-
 <!-- TECH STACK -->
 
 <h2 align="center">✦ Tech Stack & Tools ✦</h2>
@@ -75,39 +74,47 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
   <i>Things I use, build with and continue to explore.</i>
 </p>
 
-<h3 align="center">Programming Languages</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c&theme=dark" alt="Python and C"/>
-</p>
-
-<h3 align="center">Machine Learning & Data Science</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,pytorch,opencv&theme=dark" alt="ML tools"/>
-</p>
-
-<h3 align="center">Databases</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL"/>
-</p>
-
-<h3 align="center">Frameworks & Development Tools</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flask,php,git,github,vscode,html,css&theme=dark" alt="Development tools"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pandas-C6A66B?style=flat-square&logo=pandas&logoColor=0B0B0F"/>
-  <img src="https://img.shields.io/badge/Matplotlib-812D3B?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Plotly-C6A66B?style=flat-square&logo=plotly&logoColor=0B0B0F"/>
-  <img src="https://img.shields.io/badge/XGBoost-812D3B?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MediaPipe-527B7B?style=flat-square&logo=google&logoColor=white"/>
-</p>
-
-<br>
+<table align="center" width="88%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=15&duration=3000&pause=1000&color=C6A66B&center=true&vCenter=true&repeat=false&width=340&height=35&lines=Programming+Languages+%26+Databases" alt="Programming Languages & Databases"/>
+      </p>
+      <img src="https://skillicons.dev/icons?i=python,c,mysql&theme=dark" alt="Python, C, MySQL"/>
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-0B0B0F?style=flat-square&logo=python&logoColor=C6A66B"/>
+      <img src="https://img.shields.io/badge/C-0B0B0F?style=flat-square&logo=c&logoColor=812D3B"/>
+      <img src="https://img.shields.io/badge/MySQL-0B0B0F?style=flat-square&logo=mysql&logoColor=C6A66B"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=15&duration=3000&pause=1000&color=C6A66B&center=true&vCenter=true&repeat=false&width=340&height=35&lines=Machine+Learning+%26+Data+Science" alt="Machine Learning & Data Science"/>
+      </p>
+      <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch, OpenCV"/>
+      <br><br>
+      <img src="https://img.shields.io/badge/NumPy-C6A66B?style=flat-square&logo=numpy&logoColor=0B0B0F"/>
+      <img src="https://img.shields.io/badge/Pandas-812D3B?style=flat-square&logo=pandas&logoColor=E8DFD0"/>
+      <img src="https://img.shields.io/badge/XGBoost-C6A66B?style=flat-square&logo=python&logoColor=0B0B0F"/>
+      <img src="https://img.shields.io/badge/MediaPipe-812D3B?style=flat-square&logo=google&logoColor=E8DFD0"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=15&duration=3000&pause=1000&color=C6A66B&center=true&vCenter=true&repeat=false&width=340&height=35&lines=Frameworks+%26+Development+Tools" alt="Frameworks & Development Tools"/>
+      </p>
+      <img src="https://skillicons.dev/icons?i=flask,php,git,github,vscode,html,css&theme=dark&perline=4" alt="Development tools"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=15&duration=3000&pause=1000&color=C6A66B&center=true&vCenter=true&repeat=false&width=340&height=35&lines=Data+Visualization" alt="Data Visualization"/>
+      </p>
+      <br>
+      <img src="https://img.shields.io/badge/Matplotlib-812D3B?style=for-the-badge&logo=python&logoColor=E8DFD0"/>
+      <img src="https://img.shields.io/badge/Plotly-C6A66B?style=for-the-badge&logo=plotly&logoColor=0B0B0F"/>
+    </td>
+  </tr>
+</table>
 
 
 <!-- RESEARCH AND LEADERSHIP -->
