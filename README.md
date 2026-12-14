@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="./Gemini_Generated_Image_ruxyhjruxyhjruxy%20(1).png"
+    src="./banner.png"
     width="100%"
     alt="Varneka - Veni Vidi Vici"
   />
