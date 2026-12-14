@@ -56,7 +56,7 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 
 <td width="35%" align="center" valign="middle">
   <img
-    src="./download (5).jpg"
+    src="./abtme.png"
     width="100%"
     alt="Athena - Goddess of Wisdom and Strategy"
   />
