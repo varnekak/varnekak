@@ -5,11 +5,13 @@
 
 <!-- HEADER BANNER -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:21152F,40:49345F,75:765C85,100:A78BBA&height=240&section=header&text=VARNEKA%20K&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning&descSize=16&descAlignY=58&descColor=E4D5ED">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:49345F,50:765C85,100:A78BBA&height=240&section=header&text=VARNEKA%20K&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning&descSize=16&descAlignY=58&descColor=FFFFFF">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:21152F,40:49345F,75:765C85,100:A78BBA&height=240&section=header&text=VARNEKA%20K&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning&descSize=16&descAlignY=58&descColor=E4D5ED" alt="Purple profile banner">
-</picture>
+<p align="center">
+  <img
+    src="./Gemini_Generated_Image_ruxyhjruxyhjruxy%20(1).png"
+    width="100%"
+    alt="Varneka - Veni Vidi Vici"
+  />
+</p>
 
 <!-- INTRODUCTION -->
 
