@@ -168,48 +168,14 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 
 <br>
 
-<!-- CONTRIBUTION SNAKE -->
+<!-- CONTRIBUTION garden -->
 
 <h2 align="center">✦ My Contribution Garden ✦</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/varnekak/varnekak/output/contribution-garden-dark.svg" />
+  <img alt="My GitHub contribution garden" src="https://raw.githubusercontent.com/varnekak/varnekak/output/contribution-garden.svg" />
+</picture>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/varnekak/varnekak/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
-</p>
-
-<!--
-GITHUB ACTION SETUP:
-
-Create this file:
-.github/workflows/snake.yml
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=C6A66B&color_dots=29272A,812D3B,527B7B,C6A66B,E8DFD0
-
-      - name: Deploy Snake
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
--->
 
 <br>
 
