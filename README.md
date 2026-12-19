@@ -163,10 +163,15 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student at **Rajalaksh
 <h2 align="center">✦ Contribution Activity ✦</h2>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=varnekak&bg_color=0B0B0F&color=E8DFD0&line=C6A66B&point=812D3B&area=true&hide_border=true&custom_title=My%20Coding%20Journey" alt="Contribution graph"/>
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=varnekak&bg_color=0B0B0F&color=E8DFD0&line=C6A66B&point=812D3B&area=true&hide_border=true&custom_title=My%20Coding%20Journey"
+    alt="Contribution graph"
+  />
 </p>
 
 <br>
+
 
 <!-- CONTRIBUTION garden -->
 
